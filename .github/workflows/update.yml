@@ -1,0 +1,29 @@
+name: update-zamena
+
+on:
+  schedule:
+    - cron: "*/30 3-19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r parser/requirements.txt
+      - name: Скачать PDF и разобрать замены
+        run: |
+          mkdir -p data
+          python parser/parse_zamena.py --url https://pk.brest.by/zamena.pdf --out data/zamena.json
+      - name: Закоммитить, если замены изменились
+        run: |
+          git config user.name "zamena-bot"
+          git config user.email "zamena-bot@users.noreply.github.com"
+          git add data/zamena.json
+          git diff --staged --quiet || (git commit -m "Обновление замен" && git push)
