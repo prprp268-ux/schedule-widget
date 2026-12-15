@@ -1,42 +1,36 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "entries": [
   {
    "group": "21С",
-   "n": 1,
+   "n": 3,
    "removed": {
     "sg": 0,
-    "subject": "Деловая документация",
-    "teacher": "Гринько Ж.Н.",
-    "room": "208"
+    "subject": "ТЭО сварки плавллением",
+    "teacher": "Гладких Ю.Л.",
+    "room": "103"
    },
-   "added": null
+   "added": {
+    "sg": 0,
+    "subject": "История Беларуси",
+    "teacher": "Колесникович Е.С.",
+    "room": "208"
+   }
   },
   {
    "group": "21С",
    "n": 4,
    "removed": {
     "sg": 0,
-    "subject": "Технология и ТЭ оборуд. ГПО",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   },
-   "added": null
-  },
-  {
-   "group": "21С",
-   "n": 5,
-   "removed": {
-    "sg": 0,
-    "subject": "Технология и ТЭ оборуд. ГПО",
-    "teacher": "Занько Н.И.",
-    "room": "306"
+    "subject": "ТЭО сварки плавллением",
+    "teacher": "Гладких Ю.Л.",
+    "room": "103"
    },
    "added": {
-    "sg": 1,
-    "subject": "Инж. граф.",
-    "teacher": "Стрельчук Н.Р.",
-    "room": "210"
+    "sg": 0,
+    "subject": "Охрана труда",
+    "teacher": "Картелев Ю.В.",
+    "room": "204"
    }
   },
   {
@@ -44,66 +38,49 @@
    "n": 5,
    "removed": null,
    "added": {
-    "sg": 2,
-    "subject": "Инж. граф.",
-    "teacher": "Картелев Ю.В.",
-    "room": "303"
-   }
-  },
-  {
-   "group": "21С",
-   "n": 6,
-   "removed": null,
-   "added": {
-    "sg": 1,
-    "subject": "Инж. граф.",
-    "teacher": "Стрельчук Н.Р.",
-    "room": "210"
-   }
-  },
-  {
-   "group": "21С",
-   "n": 6,
-   "removed": null,
-   "added": {
-    "sg": 2,
-    "subject": "Инж. граф.",
-    "teacher": "Картелев Ю.В.",
-    "room": "303"
-   }
-  },
-  {
-   "group": "21С",
-   "n": 7,
-   "removed": null,
-   "added": {
     "sg": 0,
-    "subject": "Материаловедение и ТМ",
-    "teacher": "Кошель И.В.",
-    "room": "207"
-   }
-  },
-  {
-   "group": "21С",
-   "n": 7,
-   "removed": {
-    "sg": 1,
-    "subject": "Инж. граф.",
-    "teacher": "Стрельчук Н.Р.",
-    "room": "210"
-   },
-   "added": null
-  },
-  {
-   "group": "21С",
-   "n": 7,
-   "removed": {
-    "sg": 2,
-    "subject": "Инж. граф.",
+    "subject": "Охрана труда",
     "teacher": "Картелев Ю.В.",
     "room": "204"
+   }
+  },
+  {
+   "group": "21С",
+   "n": 5,
+   "removed": {
+    "sg": 1,
+    "subject": "Физ. культ.",
+    "teacher": "Невар Ю.Ф.",
+    "room": "Сз1"
    },
    "added": null
+  },
+  {
+   "group": "21С",
+   "n": 5,
+   "removed": {
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Бонцевич А. М.",
+    "room": "Сз2"
+   },
+   "added": null
+  },
+  {
+   "group": "21С",
+   "n": 7,
+   "removed": {
+    "sg": 0,
+    "subject": "История Беларуси",
+    "teacher": "Колесникович Е.С.",
+    "room": "208"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Техническая механика",
+    "teacher": "Дыдышко Е.В.",
+    "room": "304"
+   }
   },
   {
    "group": "21С",
@@ -111,47 +88,25 @@
    "removed": null,
    "added": {
     "sg": 0,
-    "subject": "Материаловедение и ТМ",
-    "teacher": "Кошель И.В.",
-    "room": "207"
+    "subject": "Техническая механика",
+    "teacher": "Дыдышко Е.В.",
+    "room": "304"
    }
-  },
-  {
-   "group": "21С",
-   "n": 8,
-   "removed": {
-    "sg": 1,
-    "subject": "Инж. граф.",
-    "teacher": "Стрельчук Н.Р.",
-    "room": "210"
-   },
-   "added": null
-  },
-  {
-   "group": "21С",
-   "n": 8,
-   "removed": {
-    "sg": 2,
-    "subject": "Инж. граф.",
-    "teacher": "Картелев Ю.В.",
-    "room": "204"
-   },
-   "added": null
   },
   {
    "group": "21Т",
    "n": 1,
    "removed": {
     "sg": 0,
-    "subject": "История государствен.",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
+    "subject": "Материаловедение и ТМ",
+    "teacher": "Кошель И.В.",
+    "room": "207"
    },
    "added": {
     "sg": 0,
-    "subject": "Охрана труда",
-    "teacher": "Климович С.В.",
-    "room": "105"
+    "subject": "Электротехн. с осн. электрон.",
+    "teacher": "Костюков Р.Н.",
+    "room": "303"
    }
   },
   {
@@ -159,15 +114,15 @@
    "n": 2,
    "removed": {
     "sg": 0,
-    "subject": "История государствен.",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
+    "subject": "Материаловедение и ТМ",
+    "teacher": "Кошель И.В.",
+    "room": "207"
    },
    "added": {
     "sg": 0,
-    "subject": "Охрана труда",
-    "teacher": "Климович С.В.",
-    "room": "105"
+    "subject": "Электротехн. с осн. электрон.",
+    "teacher": "Костюков Р.Н.",
+    "room": "303"
    }
   },
   {
@@ -177,7 +132,7 @@
     "sg": 0,
     "subject": "Слесарное дело",
     "teacher": "Картелев Ю.В.",
-    "room": "306"
+    "room": "210"
    },
    "added": {
     "sg": 1,
@@ -199,68 +154,29 @@
   },
   {
    "group": "21Т",
-   "n": 6,
+   "n": 4,
    "removed": {
+    "sg": 0,
+    "subject": "Слесарное дело",
+    "teacher": "Картелев Ю.В.",
+    "room": "204"
+   },
+   "added": {
     "sg": 1,
     "subject": "Физ. культ.",
     "teacher": "Невар Ю.Ф.",
     "room": "Сз1"
-   },
-   "added": null
+   }
   },
   {
    "group": "21Т",
-   "n": 6,
-   "removed": {
+   "n": 4,
+   "removed": null,
+   "added": {
     "sg": 2,
     "subject": "Физ. культ.",
     "teacher": "Мельникович В.В.",
     "room": "Сз3"
-   },
-   "added": null
-  },
-  {
-   "group": "21Т",
-   "n": 7,
-   "removed": null,
-   "added": {
-    "sg": 1,
-    "subject": "Инж. граф.",
-    "teacher": "Кобринец Н.В.",
-    "room": "301"
-   }
-  },
-  {
-   "group": "21Т",
-   "n": 7,
-   "removed": null,
-   "added": {
-    "sg": 2,
-    "subject": "Инж. граф.",
-    "teacher": "Картелев Ю.В.",
-    "room": "303"
-   }
-  },
-  {
-   "group": "21Т",
-   "n": 8,
-   "removed": null,
-   "added": {
-    "sg": 1,
-    "subject": "Инж. граф.",
-    "teacher": "Кобринец Н.В.",
-    "room": "301"
-   }
-  },
-  {
-   "group": "21Т",
-   "n": 8,
-   "removed": null,
-   "added": {
-    "sg": 2,
-    "subject": "Инж. граф.",
-    "teacher": "Картелев Ю.В.",
-    "room": "303"
    }
   },
   {
@@ -268,15 +184,15 @@
    "n": 3,
    "removed": {
     "sg": 0,
-    "subject": "Материаловед. и осн. ТМ",
-    "teacher": "Кошель И.В.",
-    "room": "207"
+    "subject": "Нормир. точности и ТИ",
+    "teacher": "Кобринец Н.В.",
+    "room": "301"
    },
    "added": {
     "sg": 0,
-    "subject": "Деловые коммуникации",
-    "teacher": "Гришко Н.А.",
-    "room": "209"
+    "subject": "Устройство автомобилей",
+    "teacher": "Недбайло В.В.",
+    "room": "202"
    }
   },
   {
@@ -284,102 +200,113 @@
    "n": 4,
    "removed": {
     "sg": 0,
-    "subject": "Материаловед. и осн. ТМ",
-    "teacher": "Кошель И.В.",
-    "room": "207"
-   },
-   "added": null
-  },
-  {
-   "group": "22А",
-   "n": 5,
-   "removed": {
-    "sg": 0,
-    "subject": "Деловые коммуникации",
-    "teacher": "Гришко Н.А.",
-    "room": "209"
+    "subject": "Нормир. точности и ТИ",
+    "teacher": "Кобринец Н.В.",
+    "room": "301"
    },
    "added": {
     "sg": 0,
-    "subject": "История государствен.",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
+    "subject": "Устройство автомобилей",
+    "teacher": "Недбайло В.В.",
+    "room": "202"
+   }
+  },
+  {
+   "group": "22А",
+   "n": 6,
+   "removed": {
+    "sg": 0,
+    "subject": "Электротехн. с осн. электрон.",
+    "teacher": "Костюков Р.Н.",
+    "room": "303"
+   },
+   "added": {
+    "sg": 1,
+    "subject": "Физ. культ.",
+    "teacher": "Невар Ю.Ф.",
+    "room": "Сз1"
+   }
+  },
+  {
+   "group": "22А",
+   "n": 6,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Медведь В.А.",
+    "room": "Сз4"
    }
   },
   {
    "group": "22А",
    "n": 7,
    "removed": {
+    "sg": 0,
+    "subject": "Электротехн. с осн. электрон.",
+    "teacher": "Костюков Р.Н.",
+    "room": "303"
+   },
+   "added": null
+  },
+  {
+   "group": "22А",
+   "n": 8,
+   "removed": {
+    "sg": 0,
+    "subject": "Техоология обслуж. автомоб.",
+    "teacher": "Кривецкий С.М.",
+    "room": "107"
+   },
+   "added": null
+  },
+  {
+   "group": "22А",
+   "n": 9,
+   "removed": {
+    "sg": 0,
+    "subject": "Техоология обслуж. автомоб.",
+    "teacher": "Кривецкий С.М.",
+    "room": "107"
+   },
+   "added": null
+  },
+  {
+   "group": "О21",
+   "n": 1,
+   "removed": {
+    "sg": 0,
+    "subject": "Спецтехнология-электромонт.",
+    "teacher": "Костюков Р.Н.",
+    "room": "303"
+   },
+   "added": null
+  },
+  {
+   "group": "О21",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Спецтехнология-электромонт.",
+    "teacher": "Костюков Р.Н.",
+    "room": "303"
+   },
+   "added": null
+  },
+  {
+   "group": "О21",
+   "n": 4,
+   "removed": {
+    "sg": 0,
+    "subject": "Физ. культ.",
+    "teacher": "Медведь В.А.",
+    "room": "Сз4"
+   },
+   "added": {
     "sg": 0,
     "subject": "Охрана труда",
     "teacher": "Шустик С.Ф.",
     "room": "203"
-   },
-   "added": null
-  },
-  {
-   "group": "22А",
-   "n": 8,
-   "removed": {
-    "sg": 0,
-    "subject": "История государствен.",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
-   },
-   "added": null
-  },
-  {
-   "group": "О21",
-   "n": 3,
-   "removed": {
-    "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Вахильчук А.В.",
-    "room": "115"
-   },
-   "added": {
-    "sg": 1,
-    "subject": "Пр. информ.",
-    "teacher": "Кирикович О.В.",
-    "room": "307"
-   }
-  },
-  {
-   "group": "О21",
-   "n": 3,
-   "removed": null,
-   "added": {
-    "sg": 2,
-    "subject": "Пр. информ.",
-    "teacher": "Гришко С.А.",
-    "room": "205"
-   }
-  },
-  {
-   "group": "О21",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Вахильчук А.В.",
-    "room": "115"
-   },
-   "added": {
-    "sg": 1,
-    "subject": "Пр. информ.",
-    "teacher": "Кирикович О.В.",
-    "room": "307"
-   }
-  },
-  {
-   "group": "О21",
-   "n": 4,
-   "removed": null,
-   "added": {
-    "sg": 2,
-    "subject": "Пр. информ.",
-    "teacher": "Гришко С.А.",
-    "room": "205"
    }
   },
   {
@@ -387,38 +314,27 @@
    "n": 5,
    "removed": {
     "sg": 0,
-    "subject": "Электротехника",
-    "teacher": "Костюков Р.Н.",
-    "room": "303"
+    "subject": "Деловые коммуникации",
+    "teacher": "Гришко Н.А.",
+    "room": "209"
    },
    "added": {
     "sg": 0,
-    "subject": "Физ. культ.",
-    "teacher": "Медведь В.А.",
-    "room": "Сз4"
+    "subject": "Охрана труда",
+    "teacher": "Шустик С.Ф.",
+    "room": "203"
    }
   },
   {
    "group": "О21",
-   "n": 6,
-   "removed": {
+   "n": 9,
+   "removed": null,
+   "added": {
     "sg": 0,
-    "subject": "Электротехника",
-    "teacher": "Костюков Р.Н.",
-    "room": "303"
-   },
-   "added": null
-  },
-  {
-   "group": "О21",
-   "n": 8,
-   "removed": {
-    "sg": 0,
-    "subject": "Физ. культ.",
-    "teacher": "Медведь В.А.",
-    "room": "Сз4"
-   },
-   "added": null
+    "subject": "Основы права",
+    "teacher": "Пешко Н.Н.",
+    "room": "313"
+   }
   },
   {
    "group": "341",
@@ -426,9 +342,9 @@
    "removed": null,
    "added": {
     "sg": 0,
-    "subject": "Правовые основы ДД",
-    "teacher": "Германович С.А.",
-    "room": "201"
+    "subject": "ПО кузовщик",
+    "teacher": "Коржев П.Н.",
+    "room": "109"
    }
   },
   {
@@ -437,13 +353,224 @@
    "removed": null,
    "added": {
     "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Шустик С.Ф.",
-    "room": "203"
+    "subject": "ПО кузовщик",
+    "teacher": "Коржев П.Н.",
+    "room": "109"
    }
   },
   {
    "group": "341",
+   "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "Устр-во и эксплуат.автом.«С»",
+    "teacher": "Шустик С.Ф.",
+    "room": "203"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО кузовщик",
+    "teacher": "Коржев П.Н.",
+    "room": "109"
+   }
+  },
+  {
+   "group": "341",
+   "n": 4,
+   "removed": {
+    "sg": 0,
+    "subject": "Устр-во и эксплуат.автом.«С»",
+    "teacher": "Шустик С.Ф.",
+    "room": "203"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО кузовщик",
+    "teacher": "Коржев П.Н.",
+    "room": "109"
+   }
+  },
+  {
+   "group": "341",
+   "n": 5,
+   "removed": {
+    "sg": 0,
+    "subject": "Охрана труда",
+    "teacher": "Семенюк Л. А.",
+    "room": "114"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО кузовщик",
+    "teacher": "Коржев П.Н.",
+    "room": "109"
+   }
+  },
+  {
+   "group": "341",
+   "n": 6,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "ПО кузовщик",
+    "teacher": "Коржев П.Н.",
+    "room": "109"
+   }
+  },
+  {
+   "group": "341",
+   "n": 7,
+   "removed": {
+    "sg": 0,
+    "subject": "Правила ДД",
+    "teacher": "Германович С.А.",
+    "room": "201"
+   },
+   "added": null
+  },
+  {
+   "group": "341",
+   "n": 8,
+   "removed": {
+    "sg": 0,
+    "subject": "Правила ДД",
+    "teacher": "Германович С.А.",
+    "room": "201"
+   },
+   "added": null
+  },
+  {
+   "group": "341",
+   "n": 9,
+   "removed": {
+    "sg": 0,
+    "subject": "Первая помощь при ДТП",
+    "teacher": "Горячева Т.Н.",
+    "room": "302"
+   },
+   "added": null
+  },
+  {
+   "group": "351",
+   "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "Правила ДД",
+    "teacher": "Германович С.А.",
+    "room": "201"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Основы управ. ТС и БД",
+    "teacher": "Германович С.А.",
+    "room": "201"
+   }
+  },
+  {
+   "group": "351",
+   "n": 4,
+   "removed": {
+    "sg": 0,
+    "subject": "Правила ДД",
+    "teacher": "Германович С.А.",
+    "room": "201"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Основы управ. ТС и БД",
+    "teacher": "Германович С.А.",
+    "room": "201"
+   }
+  },
+  {
+   "group": "351",
+   "n": 8,
+   "removed": {
+    "sg": 0,
+    "subject": "Бел. язык (проф)",
+    "teacher": "Батюшко О.В.",
+    "room": "309"
+   },
+   "added": {
+    "sg": 1,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Панасюк Д.Г.",
+    "room": "310"
+   }
+  },
+  {
+   "group": "351",
+   "n": 8,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   }
+  },
+  {
+   "group": "362",
+   "n": 1,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "Бел. язык (проф)",
+    "teacher": "Батюшко О.В.",
+    "room": "309"
+   }
+  },
+  {
+   "group": "362",
+   "n": 1,
+   "removed": {
+    "sg": 1,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   },
+   "added": null
+  },
+  {
+   "group": "362",
+   "n": 1,
+   "removed": {
+    "sg": 2,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Бондарук О.К.",
+    "room": "305"
+   },
+   "added": null
+  },
+  {
+   "group": "362",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Бел. язык (проф)",
+    "teacher": "Батюшко О.В.",
+    "room": "309"
+   },
+   "added": {
+    "sg": 1,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   }
+  },
+  {
+   "group": "362",
+   "n": 2,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Бондарук О.К.",
+    "room": "305"
+   }
+  },
+  {
+   "group": "362",
    "n": 3,
    "removed": {
     "sg": 0,
@@ -452,15 +579,42 @@
     "room": "309"
    },
    "added": {
-    "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Шустик С.Ф.",
-    "room": "203"
+    "sg": 1,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
    }
   },
   {
-   "group": "341",
+   "group": "362",
+   "n": 3,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Ин.яз.в проф.",
+    "teacher": "Бондарук О.К.",
+    "room": "305"
+   }
+  },
+  {
+   "group": "362",
    "n": 6,
+   "removed": {
+    "sg": 0,
+    "subject": "Охрана труда",
+    "teacher": "Шустик С.Ф.",
+    "room": "203"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Спецтехнология-оператор",
+    "teacher": "Рыжкова Л. А.",
+    "room": "105"
+   }
+  },
+  {
+   "group": "362",
+   "n": 8,
    "removed": {
     "sg": 0,
     "subject": "Физ. культ.",
@@ -469,81 +623,6 @@
    },
    "added": {
     "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Шустик С.Ф.",
-    "room": "203"
-   }
-  },
-  {
-   "group": "341",
-   "n": 8,
-   "removed": {
-    "sg": 0,
-    "subject": "Спецтехнология-элек.газосвар.",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Шустик С.Ф.",
-    "room": "203"
-   }
-  },
-  {
-   "group": "341",
-   "n": 9,
-   "removed": {
-    "sg": 0,
-    "subject": "Спецтехнология-элек.газосвар.",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   },
-   "added": null
-  },
-  {
-   "group": "361",
-   "n": 2,
-   "removed": {
-    "sg": 0,
-    "subject": "Спецтехнология -токарь",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Физ. культ.",
-    "teacher": "Медведь В.А.",
-    "room": "Сз4"
-   }
-  },
-  {
-   "group": "361",
-   "n": 8,
-   "removed": {
-    "sg": 0,
-    "subject": "Правила ДД",
-    "teacher": "Германович С.А.",
-    "room": "201"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Основы права",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
-   }
-  },
-  {
-   "group": "361",
-   "n": 9,
-   "removed": {
-    "sg": 0,
-    "subject": "Правила ДД",
-    "teacher": "Германович С.А.",
-    "room": "201"
-   },
-   "added": {
-    "sg": 0,
     "subject": "Основы права",
     "teacher": "Пешко Н.Н.",
     "room": "313"
@@ -551,167 +630,23 @@
   },
   {
    "group": "362",
-   "n": 1,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО оператор с ПУ",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   }
-  },
-  {
-   "group": "362",
-   "n": 2,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО оператор с ПУ",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   }
-  },
-  {
-   "group": "362",
-   "n": 3,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО оператор с ПУ",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   }
-  },
-  {
-   "group": "362",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО оператор с ПУ",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   }
-  },
-  {
-   "group": "362",
-   "n": 5,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО оператор с ПУ",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   }
-  },
-  {
-   "group": "362",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО оператор с ПУ",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Сидоревич А.Н.",
-    "room": "102"
-   }
-  },
-  {
-   "group": "11С",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "Биология",
-    "teacher": "Попок А.С.",
-    "room": "308"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Химия",
-    "teacher": "Распопова В.В.",
-    "room": "308"
-   }
-  },
-  {
-   "group": "11С",
-   "n": 7,
-   "removed": {
-    "sg": 0,
-    "subject": "География",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
-   },
-   "added": {
-    "sg": 1,
-    "subject": "Физ. культ.",
-    "teacher": "Медведь В.А.",
-    "room": "Сз4"
-   }
-  },
-  {
-   "group": "11С",
-   "n": 7,
+   "n": 9,
    "removed": null,
    "added": {
-    "sg": 2,
-    "subject": "Физ. культ.",
-    "teacher": "Мельникович В.В.",
-    "room": "Сз3"
+    "sg": 0,
+    "subject": "Первая помощь при ДТП",
+    "teacher": "Горячева Т.Н.",
+    "room": "302"
    }
   },
   {
-   "group": "11Т",
-   "n": 1,
+   "group": "11С",
+   "n": 4,
    "removed": {
     "sg": 0,
-    "subject": "Белорусская литература",
-    "teacher": "Горегляд В.Р.",
-    "room": "315"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Белорусская литература",
-    "teacher": "Горегляд В.Р.",
-    "room": "304"
-   }
-  },
-  {
-   "group": "11Т",
-   "n": 2,
-   "removed": {
-    "sg": 0,
-    "subject": "Биология",
-    "teacher": "Попок А.С.",
-    "room": "308"
+    "subject": "Черчение",
+    "teacher": "Стрельчук Н.Р.",
+    "room": "210"
    },
    "added": {
     "sg": 0,
@@ -721,19 +656,63 @@
    }
   },
   {
-   "group": "11Т",
-   "n": 3,
-   "removed": {
+   "group": "11С",
+   "n": 5,
+   "removed": null,
+   "added": {
     "sg": 0,
     "subject": "География",
     "teacher": "Кулеш Т.П.",
     "room": "312"
+   }
+  },
+  {
+   "group": "11С",
+   "n": 5,
+   "removed": {
+    "sg": 1,
+    "subject": "Физ. культ.",
+    "teacher": "Медведь В.А.",
+    "room": "Сз4"
+   },
+   "added": null
+  },
+  {
+   "group": "11С",
+   "n": 5,
+   "removed": {
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Мельникович В.В.",
+    "room": "Сз3"
+   },
+   "added": null
+  },
+  {
+   "group": "11С",
+   "n": 7,
+   "removed": {
+    "sg": 0,
+    "subject": "Химия",
+    "teacher": "Распопова В.В.",
+    "room": "308"
    },
    "added": {
-    "sg": 0,
-    "subject": "Белорусский язык",
-    "teacher": "Батюшко О.В.",
-    "room": "309"
+    "sg": 1,
+    "subject": "Информ.",
+    "teacher": "Козак В.М.",
+    "room": "205"
+   }
+  },
+  {
+   "group": "11С",
+   "n": 7,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Информ.",
+    "teacher": "Кирикович О.В.",
+    "room": "307"
    }
   },
   {
@@ -741,37 +720,10 @@
    "n": 5,
    "removed": {
     "sg": 0,
-    "subject": "Белорусский язык",
-    "teacher": "Батюшко О.В.",
-    "room": "309"
+    "subject": "Черчение",
+    "teacher": "Стрельчук Н.Р.",
+    "room": "210"
    },
-   "added": {
-    "sg": 0,
-    "subject": "Русская литература",
-    "teacher": "Гришко Н.А.",
-    "room": "209"
-   }
-  },
-  {
-   "group": "11Т",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "Русская литература",
-    "teacher": "Гришко Н.А.",
-    "room": "209"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Обществоведение",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
-   }
-  },
-  {
-   "group": "11Т",
-   "n": 8,
-   "removed": null,
    "added": {
     "sg": 0,
     "subject": "Математика",
@@ -784,15 +736,15 @@
    "n": 1,
    "removed": {
     "sg": 0,
-    "subject": "Материаловедение",
-    "teacher": "Дыдышко Е.В.",
-    "room": "304"
+    "subject": "Русский язык",
+    "teacher": "Гришко Н.А.",
+    "room": "209"
    },
    "added": {
     "sg": 0,
-    "subject": "ПО обойщик",
-    "teacher": "Кряжева Н.Л.",
-    "room": "113"
+    "subject": "Математика",
+    "teacher": "Лукашевич Т.Н.",
+    "room": "315"
    }
   },
   {
@@ -800,63 +752,20 @@
    "n": 2,
    "removed": {
     "sg": 0,
-    "subject": "Охрана труда",
-    "teacher": "Полховский С.Ф.",
-    "room": "312"
+    "subject": "История Беларуси",
+    "teacher": "Колесникович Е.С.",
+    "room": "208"
    },
    "added": {
     "sg": 0,
-    "subject": "ПО обойщик",
-    "teacher": "Кряжева Н.Л.",
-    "room": "113"
+    "subject": "Химия",
+    "teacher": "Распопова В.В.",
+    "room": "315"
    }
   },
   {
    "group": "121",
    "n": 3,
-   "removed": {
-    "sg": 0,
-    "subject": "Охрана труда",
-    "teacher": "Полховский С.Ф.",
-    "room": "314"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО обойщик",
-    "teacher": "Кряжева Н.Л.",
-    "room": "113"
-   }
-  },
-  {
-   "group": "121",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "Русская литература",
-    "teacher": "Гришко Н.А.",
-    "room": "209"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО обойщик",
-    "teacher": "Кряжева Н.Л.",
-    "room": "113"
-   }
-  },
-  {
-   "group": "121",
-   "n": 5,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "ПО обойщик",
-    "teacher": "Кряжева Н.Л.",
-    "room": "113"
-   }
-  },
-  {
-   "group": "121",
-   "n": 6,
    "removed": {
     "sg": 0,
     "subject": "Математика",
@@ -865,139 +774,181 @@
    },
    "added": {
     "sg": 0,
-    "subject": "ПО обойщик",
-    "teacher": "Кряжева Н.Л.",
-    "room": "113"
+    "subject": "Материаловедение",
+    "teacher": "Дыдышко Е.В.",
+    "room": "304"
    }
   },
   {
    "group": "121",
-   "n": 7,
+   "n": 4,
    "removed": {
     "sg": 0,
-    "subject": "Электротехника",
-    "teacher": "Гладких Ю.Л.",
-    "room": "103"
+    "subject": "Физ. культ.",
+    "teacher": "Бонцевич А. М.",
+    "room": "Сз2"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Материаловедение",
+    "teacher": "Дыдышко Е.В.",
+    "room": "304"
+   }
+  },
+  {
+   "group": "121",
+   "n": 6,
+   "removed": {
+    "sg": 0,
+    "subject": "Физика",
+    "teacher": "Карвацкая Ю.Л.",
+    "room": "206"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Черчение",
+    "teacher": "Стрельчук Н.Р.",
+    "room": "210"
+   }
+  },
+  {
+   "group": "131",
+   "n": 1,
+   "removed": {
+    "sg": 0,
+    "subject": "Охрана труда",
+    "teacher": "Полховский С.Ф.",
+    "room": "301"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО электромонтер",
+    "teacher": "Дисковец И.С.",
+    "room": "26"
+   }
+  },
+  {
+   "group": "131",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Охрана труда",
+    "teacher": "Полховский С.Ф.",
+    "room": "301"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО электромонтер",
+    "teacher": "Дисковец И.С.",
+    "room": "26"
+   }
+  },
+  {
+   "group": "131",
+   "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "История Беларуси",
+    "teacher": "Колесникович Е.С.",
+    "room": "208"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО электромонтер",
+    "teacher": "Дисковец И.С.",
+    "room": "26"
+   }
+  },
+  {
+   "group": "131",
+   "n": 4,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "ПО электромонтер",
+    "teacher": "Дисковец И.С.",
+    "room": "26"
+   }
+  },
+  {
+   "group": "131",
+   "n": 4,
+   "removed": {
+    "sg": 1,
+    "subject": "Ин. язык",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
    },
    "added": null
   },
   {
-   "group": "121",
-   "n": 8,
+   "group": "131",
+   "n": 4,
+   "removed": {
+    "sg": 2,
+    "subject": "Ин. язык",
+    "teacher": "Бондарук О.К.",
+    "room": "305"
+   },
+   "added": null
+  },
+  {
+   "group": "131",
+   "n": 5,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "ПО электромонтер",
+    "teacher": "Дисковец И.С.",
+    "room": "26"
+   }
+  },
+  {
+   "group": "131",
+   "n": 6,
    "removed": {
     "sg": 0,
-    "subject": "Электротехника",
-    "teacher": "Гладких Ю.Л.",
-    "room": "103"
+    "subject": "Химия",
+    "teacher": "Распопова В.В.",
+    "room": "308"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО электромонтер",
+    "teacher": "Дисковец И.С.",
+    "room": "26"
+   }
+  },
+  {
+   "group": "131",
+   "n": 7,
+   "removed": {
+    "sg": 0,
+    "subject": "Электроматериаловедение",
+    "teacher": "Кошель И.В.",
+    "room": "207"
    },
    "added": null
   },
   {
    "group": "131",
    "n": 8,
-   "removed": null,
-   "added": {
+   "removed": {
     "sg": 0,
-    "subject": "География",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
-   }
+    "subject": "Электроматериаловедение",
+    "teacher": "Кошель И.В.",
+    "room": "207"
+   },
+   "added": null
   },
   {
    "group": "141",
-   "n": 4,
+   "n": 1,
    "removed": {
     "sg": 0,
-    "subject": "Спецтехнология-кузнец",
+    "subject": "Электротехника",
     "teacher": "Гладких Ю.Л.",
     "room": "103"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Математика",
-    "teacher": "Селюжицкая М.А.",
-    "room": "314"
-   }
-  },
-  {
-   "group": "141",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "Материаловедение",
-    "teacher": "Кошель И.В.",
-    "room": "207"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "География",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
-   }
-  },
-  {
-   "group": "141",
-   "n": 7,
-   "removed": {
-    "sg": 0,
-    "subject": "Материаловедение",
-    "teacher": "Кошель И.В.",
-    "room": "207"
-   },
-   "added": null
-  },
-  {
-   "group": "141",
-   "n": 8,
-   "removed": {
-    "sg": 0,
-    "subject": "География",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
-   },
-   "added": null
-  },
-  {
-   "group": "151",
-   "n": 3,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "География",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
-   }
-  },
-  {
-   "group": "151",
-   "n": 3,
-   "removed": {
-    "sg": 1,
-    "subject": "Физ. культ.",
-    "teacher": "Невар Ю.Ф.",
-    "room": "Сз1"
-   },
-   "added": null
-  },
-  {
-   "group": "151",
-   "n": 3,
-   "removed": {
-    "sg": 2,
-    "subject": "Физ. культ.",
-    "teacher": "Мельникович В.В.",
-    "room": "Сз3"
-   },
-   "added": null
-  },
-  {
-   "group": "151",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "География",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
    },
    "added": {
     "sg": 0,
@@ -1007,83 +958,40 @@
    }
   },
   {
-   "group": "151",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "Биология",
-    "teacher": "Попок А.С.",
-    "room": "308"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Химия",
-    "teacher": "Распопова В.В.",
-    "room": "315"
-   }
-  },
-  {
-   "group": "151",
-   "n": 7,
-   "removed": {
-    "sg": 0,
-    "subject": "Белорусский язык",
-    "teacher": "Терешко Т.А.",
-    "room": "309"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Охрана труда",
-    "teacher": "Полховский С.Ф.",
-    "room": "103"
-   }
-  },
-  {
-   "group": "151",
-   "n": 8,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Охрана труда",
-    "teacher": "Полховский С.Ф.",
-    "room": "103"
-   }
-  },
-  {
-   "group": "161",
-   "n": 1,
-   "removed": {
-    "sg": 0,
-    "subject": "Белорусский язык",
-    "teacher": "Батюшко О.В.",
-    "room": "309"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук В.Г.",
-    "room": "11"
-   }
-  },
-  {
-   "group": "161",
+   "group": "141",
    "n": 2,
    "removed": {
     "sg": 0,
-    "subject": "Физ. культ.",
-    "teacher": "Медведь В.А.",
-    "room": "Сз4"
+    "subject": "Электротехника",
+    "teacher": "Гладких Ю.Л.",
+    "room": "103"
    },
    "added": {
     "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук В.Г.",
-    "room": "11"
+    "subject": "География",
+    "teacher": "Кулеш Т.П.",
+    "room": "301"
    }
   },
   {
-   "group": "161",
+   "group": "141",
    "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "География",
+    "teacher": "Кулеш Т.П.",
+    "room": "206"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "География",
+    "teacher": "Кулеш Т.П.",
+    "room": "301"
+   }
+  },
+  {
+   "group": "141",
+   "n": 4,
    "removed": {
     "sg": 0,
     "subject": "Физика",
@@ -1092,105 +1000,24 @@
    },
    "added": {
     "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук В.Г.",
-    "room": "11"
+    "subject": "Белорусская литература",
+    "teacher": "Горегляд В.Р.",
+    "room": "312"
    }
   },
   {
-   "group": "161",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "Математика",
-    "teacher": "Селюжицкая М.А.",
-    "room": "314"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук В.Г.",
-    "room": "11"
-   }
-  },
-  {
-   "group": "161",
-   "n": 5,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук В.Г.",
-    "room": "11"
-   }
-  },
-  {
-   "group": "161",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "Защита от ЧС",
-    "teacher": "Стрельчук Н.Р.",
-    "room": "210"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук В.Г.",
-    "room": "11"
-   }
-  },
-  {
-   "group": "161",
-   "n": 7,
-   "removed": {
-    "sg": 0,
-    "subject": "Допуски посад.и ТИ",
-    "teacher": "Кобринец Н.В.",
-    "room": "301"
-   },
-   "added": null
-  },
-  {
-   "group": "162",
-   "n": 1,
-   "removed": {
-    "sg": 0,
-    "subject": "Физ. культ.",
-    "teacher": "Медведь В.А.",
-    "room": "Сз4"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Белорусский язык",
-    "teacher": "Батюшко О.В.",
-    "room": "309"
-   }
-  },
-  {
-   "group": "162",
-   "n": 7,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Химия",
-    "teacher": "Распопова В.В.",
-    "room": "314"
-   }
-  },
-  {
-   "group": "162",
+   "group": "141",
    "n": 7,
    "removed": {
     "sg": 1,
     "subject": "Ин. язык",
-    "teacher": "Яроцкая И.Н.",
-    "room": "311"
+    "teacher": "Панасюк Д.Г.",
+    "room": "310"
    },
    "added": null
   },
   {
-   "group": "162",
+   "group": "141",
    "n": 7,
    "removed": {
     "sg": 2,
@@ -1201,170 +1028,347 @@
    "added": null
   },
   {
-   "group": "31А",
-   "n": 1,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Оборуд. для диагностики",
-    "teacher": "Мендель А.А.",
-    "room": "204"
-   }
-  },
-  {
-   "group": "31А",
-   "n": 2,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Оборуд. для диагностики",
-    "teacher": "Мендель А.А.",
-    "room": "204"
-   }
-  },
-  {
-   "group": "31А",
-   "n": 3,
+   "group": "141",
+   "n": 8,
    "removed": {
     "sg": 0,
-    "subject": "Правила ДД",
-    "teacher": "Солоневич К.В.",
-    "room": "302"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Техоология обслуж. автомоб.",
-    "teacher": "Кривецкий С.М.",
-    "room": "107"
-   }
-  },
-  {
-   "group": "31А",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "Правила ДД",
-    "teacher": "Солоневич К.В.",
-    "room": "302"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Техоология обслуж. автомоб.",
-    "teacher": "Кривецкий С.М.",
-    "room": "107"
-   }
-  },
-  {
-   "group": "31А",
-   "n": 9,
-   "removed": {
-    "sg": 0,
-    "subject": "Техоология обслуж. автомоб.",
-    "teacher": "Кривецкий С.М.",
-    "room": "107"
+    "subject": "История Беларуси",
+    "teacher": "Колесникович Е.С.",
+    "room": "208"
    },
    "added": null
   },
   {
-   "group": "31Т",
-   "n": 3,
+   "group": "151",
+   "n": 1,
    "removed": {
     "sg": 0,
-    "subject": "Нормир. точности и ТИ",
-    "teacher": "Кобринец Н.В.",
-    "room": "301"
+    "subject": "Физика",
+    "teacher": "Карвацкая Ю.Л.",
+    "room": "206"
    },
    "added": {
     "sg": 0,
-    "subject": "Обоработка и инструмент",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
    }
   },
   {
-   "group": "31Т",
+   "group": "151",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Математика",
+    "teacher": "Селюжицкая М.А.",
+    "room": "314"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
+   }
+  },
+  {
+   "group": "151",
+   "n": 3,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
+   }
+  },
+  {
+   "group": "151",
+   "n": 3,
+   "removed": {
+    "sg": 1,
+    "subject": "Физ. культ.",
+    "teacher": "Невар Ю.Ф.",
+    "room": "Сз1"
+   },
+   "added": null
+  },
+  {
+   "group": "151",
+   "n": 3,
+   "removed": {
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Мельникович В.В.",
+    "room": "Сз3"
+   },
+   "added": null
+  },
+  {
+   "group": "151",
    "n": 4,
    "removed": {
     "sg": 0,
-    "subject": "Нормир. точности и ТИ",
-    "teacher": "Кобринец Н.В.",
-    "room": "301"
+    "subject": "Химия",
+    "teacher": "Распопова В.В.",
+    "room": "308"
    },
    "added": {
     "sg": 0,
-    "subject": "Обоработка и инструмент",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
    }
   },
   {
-   "group": "31Т",
+   "group": "151",
    "n": 5,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
+   }
+  },
+  {
+   "group": "151",
+   "n": 6,
    "removed": {
     "sg": 0,
-    "subject": "Обоработка и инструмент",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
+    "subject": "История Беларуси",
+    "teacher": "Колесникович Е.С.",
+    "room": "208"
    },
    "added": {
     "sg": 0,
-    "subject": "Психология",
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
+   }
+  },
+  {
+   "group": "151",
+   "n": 7,
+   "removed": {
+    "sg": 0,
+    "subject": "Физика",
+    "teacher": "Карвацкая Ю.Л.",
+    "room": "206"
+   },
+   "added": null
+  },
+  {
+   "group": "161",
+   "n": 2,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "Белорусская литература",
+    "teacher": "Батюшко О.В.",
+    "room": "309"
+   }
+  },
+  {
+   "group": "161",
+   "n": 2,
+   "removed": {
+    "sg": 1,
+    "subject": "Ин. язык",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   },
+   "added": null
+  },
+  {
+   "group": "161",
+   "n": 2,
+   "removed": {
+    "sg": 2,
+    "subject": "Ин. язык",
+    "teacher": "Бондарук О.К.",
+    "room": "305"
+   },
+   "added": null
+  },
+  {
+   "group": "161",
+   "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "Материаловедение",
+    "teacher": "Кошель И.В.",
+    "room": "207"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Деловые коммуникации",
+    "teacher": "Гришко Н.А.",
+    "room": "209"
+   }
+  },
+  {
+   "group": "161",
+   "n": 4,
+   "removed": {
+    "sg": 0,
+    "subject": "Материаловедение",
+    "teacher": "Кошель И.В.",
+    "room": "207"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Защита от ЧС",
+    "teacher": "Стрельчук Н.Р.",
+    "room": "210"
+   }
+  },
+  {
+   "group": "161",
+   "n": 6,
+   "removed": {
+    "sg": 0,
+    "subject": "Математика",
+    "teacher": "Селюжицкая М.А.",
+    "room": "314"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "География",
     "teacher": "Кулеш Т.П.",
     "room": "312"
    }
   },
   {
-   "group": "31Т",
-   "n": 6,
+   "group": "162",
+   "n": 1,
    "removed": {
     "sg": 0,
-    "subject": "Обоработка и инструмент",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
+    "subject": "География",
+    "teacher": "Кулеш Т.П.",
+    "room": "315"
    },
-   "added": null
+   "added": {
+    "sg": 0,
+    "subject": "География",
+    "teacher": "Кулеш Т.П.",
+    "room": "301"
+   }
   },
   {
-   "group": "31Т",
-   "n": 8,
+   "group": "162",
+   "n": 2,
    "removed": {
     "sg": 0,
-    "subject": "Гидропривод",
-    "teacher": "Дыдышко Е.В.",
-    "room": "304"
+    "subject": "Химия",
+    "teacher": "Распопова В.В.",
+    "room": "308"
    },
-   "added": null
-  },
-  {
-   "group": "31Т",
-   "n": 9,
-   "removed": {
+   "added": {
     "sg": 0,
-    "subject": "Гидропривод",
-    "teacher": "Дыдышко Е.В.",
-    "room": "304"
-   },
-   "added": null
+    "subject": "История Беларуси",
+    "teacher": "Колесникович Е.С.",
+    "room": "208"
+   }
   },
   {
-   "group": "32А",
+   "group": "162",
    "n": 3,
    "removed": {
     "sg": 0,
-    "subject": "Правила ДД",
-    "teacher": "Германович С.А.",
-    "room": "201"
+    "subject": "Электротехника",
+    "teacher": "Вахильчук А.В.",
+    "room": "115"
    },
-   "added": null
+   "added": {
+    "sg": 0,
+    "subject": "Защита от ЧС",
+    "teacher": "Стрельчук Н.Р.",
+    "room": "210"
+   }
   },
   {
-   "group": "32А",
+   "group": "162",
    "n": 4,
    "removed": {
     "sg": 0,
-    "subject": "Правила ДД",
-    "teacher": "Германович С.А.",
-    "room": "201"
+    "subject": "Электротехника",
+    "teacher": "Вахильчук А.В.",
+    "room": "115"
+   },
+   "added": {
+    "sg": 1,
+    "subject": "Ин. язык",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   }
+  },
+  {
+   "group": "162",
+   "n": 4,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Ин. язык",
+    "teacher": "Бондарук О.К.",
+    "room": "305"
+   }
+  },
+  {
+   "group": "162",
+   "n": 6,
+   "removed": {
+    "sg": 0,
+    "subject": "Математика",
+    "teacher": "Лукашевич Т.Н.",
+    "room": "315"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Химия",
+    "teacher": "Распопова В.В.",
+    "room": "308"
+   }
+  },
+  {
+   "group": "31А",
+   "n": 1,
+   "removed": {
+    "sg": 0,
+    "subject": "Бел. язык (проф)",
+    "teacher": "Батюшко О.В.",
+    "room": "309"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Техоология обслуж. автомоб.",
+    "teacher": "Кривецкий С.М.",
+    "room": "107"
+   }
+  },
+  {
+   "group": "31А",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Оборуд. для диагностики",
+    "teacher": "Мендель А.А.",
+    "room": "204"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Техоология обслуж. автомоб.",
+    "teacher": "Кривецкий С.М.",
+    "room": "107"
+   }
+  },
+  {
+   "group": "31А",
+   "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "Оборуд. для диагностики",
+    "teacher": "Мендель А.А.",
+    "room": "204"
    },
    "added": {
     "sg": 0,
@@ -1374,8 +1378,78 @@
    }
   },
   {
-   "group": "32А",
+   "group": "31Т",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Психология",
+    "teacher": "Кулеш Т.П.",
+    "room": "315"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Металлорежущие станки",
+    "teacher": "Рыжкова Л. А.",
+    "room": "105"
+   }
+  },
+  {
+   "group": "31Т",
+   "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "Гидропривод",
+    "teacher": "Дыдышко Е.В.",
+    "room": "304"
+   },
+   "added": {
+    "sg": 2,
+    "subject": "САПР(ПР)",
+    "teacher": "Козак В.М.",
+    "room": "205"
+   }
+  },
+  {
+   "group": "31Т",
+   "n": 4,
+   "removed": {
+    "sg": 0,
+    "subject": "Гидропривод",
+    "teacher": "Дыдышко Е.В.",
+    "room": "304"
+   },
+   "added": {
+    "sg": 2,
+    "subject": "САПР(ПР)",
+    "teacher": "Козак В.М.",
+    "room": "205"
+   }
+  },
+  {
+   "group": "31Т",
    "n": 5,
+   "removed": {
+    "sg": 0,
+    "subject": "Программирование обработки",
+    "teacher": "Рыжкова Л. А.",
+    "room": "105"
+   },
+   "added": null
+  },
+  {
+   "group": "31Т",
+   "n": 6,
+   "removed": {
+    "sg": 0,
+    "subject": "Программирование обработки",
+    "teacher": "Рыжкова Л. А.",
+    "room": "105"
+   },
+   "added": null
+  },
+  {
+   "group": "32А",
+   "n": 2,
    "removed": {
     "sg": 0,
     "subject": "Основы права",
@@ -1383,134 +1457,112 @@
     "room": "313"
    },
    "added": {
-    "sg": 0,
-    "subject": "Устройство и обсл. эл.мобилей",
-    "teacher": "Мендель А.А.",
-    "room": "204"
-   }
-  },
-  {
-   "group": "32А",
-   "n": 6,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Устройство и обсл. эл.мобилей",
-    "teacher": "Мендель А.А.",
-    "room": "204"
-   }
-  },
-  {
-   "group": "32А",
-   "n": 7,
-   "removed": {
-    "sg": 0,
-    "subject": "Техоология обслуж. автомоб.",
-    "teacher": "Кривецкий С.М.",
-    "room": "107"
-   },
-   "added": null
-  },
-  {
-   "group": "32А",
-   "n": 8,
-   "removed": {
-    "sg": 0,
-    "subject": "Техоология обслуж. автомоб.",
-    "teacher": "Кривецкий С.М.",
-    "room": "107"
-   },
-   "added": null
-  },
-  {
-   "group": "32С",
-   "n": 1,
-   "removed": {
-    "sg": 0,
-    "subject": "Технология и ТЭ. оборуд. СД",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   },
-   "added": null
-  },
-  {
-   "group": "32С",
-   "n": 2,
-   "removed": {
-    "sg": 0,
-    "subject": "Технология и ТЭ. оборуд. СД",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Ресурсосберег. технолог. в СП",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   }
-  },
-  {
-   "group": "32С",
-   "n": 3,
-   "removed": {
-    "sg": 0,
-    "subject": "Произв. сварн. конструкций",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Ресурсосберег. технолог. в СП",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   }
-  },
-  {
-   "group": "32С",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "Произв. сварн. конструкций",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
-   },
-   "added": {
     "sg": 1,
-    "subject": "Физ. культ.",
-    "teacher": "Невар Ю.Ф.",
-    "room": "Сз1"
-   }
-  },
-  {
-   "group": "32С",
-   "n": 4,
-   "removed": null,
-   "added": {
-    "sg": 2,
     "subject": "Физ. культ.",
     "teacher": "Мельникович В.В.",
     "room": "Сз3"
    }
   },
   {
+   "group": "32А",
+   "n": 2,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Бонцевич А. М.",
+    "room": "Сз2"
+   }
+  },
+  {
+   "group": "32А",
+   "n": 3,
+   "removed": {
+    "sg": 0,
+    "subject": "Устройство автомобилей",
+    "teacher": "Недбайло В.В.",
+    "room": "202"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Техоология обслуж. автомоб.",
+    "teacher": "Кривецкий С.М.",
+    "room": "107"
+   }
+  },
+  {
+   "group": "32А",
+   "n": 4,
+   "removed": {
+    "sg": 0,
+    "subject": "Устройство автомобилей",
+    "teacher": "Недбайло В.В.",
+    "room": "202"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Техоология обслуж. автомоб.",
+    "teacher": "Кривецкий С.М.",
+    "room": "107"
+   }
+  },
+  {
+   "group": "32А",
+   "n": 8,
+   "removed": {
+    "sg": 0,
+    "subject": "Устройство и обсл. эл.мобилей",
+    "teacher": "Мендель А.А.",
+    "room": "204"
+   },
+   "added": null
+  },
+  {
+   "group": "32А",
+   "n": 9,
+   "removed": {
+    "sg": 0,
+    "subject": "Устройство и обсл. эл.мобилей",
+    "teacher": "Мендель А.А.",
+    "room": "204"
+   },
+   "added": null
+  },
+  {
    "group": "32С",
    "n": 5,
    "removed": {
     "sg": 0,
-    "subject": "Психология",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
+    "subject": "ТЭО сварки плавллением",
+    "teacher": "Гладких Ю.Л.",
+    "room": "103"
    },
-   "added": null
+   "added": {
+    "sg": 1,
+    "subject": "Ин.яз.(проф)",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   }
+  },
+  {
+   "group": "32С",
+   "n": 5,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Ин.яз.(проф)",
+    "teacher": "Бондарук О.К.",
+    "room": "305"
+   }
   },
   {
    "group": "32С",
    "n": 6,
    "removed": {
     "sg": 0,
-    "subject": "Психология",
-    "teacher": "Кулеш Т.П.",
-    "room": "312"
+    "subject": "ТЭО сварки плавллением",
+    "teacher": "Гладких Ю.Л.",
+    "room": "103"
    },
    "added": {
     "sg": 1,
@@ -1531,151 +1583,45 @@
    }
   },
   {
-   "group": "261",
-   "n": 1,
+   "group": "32С",
+   "n": 8,
    "removed": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук М.Г.",
-    "room": "13"
+    "sg": 1,
+    "subject": "Физ. культ.",
+    "teacher": "Невар Ю.Ф.",
+    "room": "Сз1"
    },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Шостакович К.С.",
-    "room": "108"
-   }
+   "added": null
   },
   {
-   "group": "261",
-   "n": 2,
+   "group": "32С",
+   "n": 8,
    "removed": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук М.Г.",
-    "room": "13"
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Мельникович В.В.",
+    "room": "Сз3"
    },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Шостакович К.С.",
-    "room": "108"
-   }
-  },
-  {
-   "group": "261",
-   "n": 3,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук М.Г.",
-    "room": "13"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Шостакович К.С.",
-    "room": "108"
-   }
+   "added": null
   },
   {
    "group": "261",
    "n": 4,
    "removed": {
     "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук М.Г.",
-    "room": "13"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Шостакович К.С.",
-    "room": "108"
-   }
-  },
-  {
-   "group": "261",
-   "n": 5,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук М.Г.",
-    "room": "13"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Шостакович К.С.",
-    "room": "108"
-   }
-  },
-  {
-   "group": "261",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "ПО токарь",
-    "teacher": "Ильчук М.Г.",
-    "room": "13"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "ПО слесарь",
-    "teacher": "Шостакович К.С.",
-    "room": "108"
-   }
-  },
-  {
-   "group": "262",
-   "n": 1,
-   "removed": {
-    "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Шустик С.Ф.",
-    "room": "203"
+    "subject": "Допризывная подготовка",
+    "teacher": "Солоневич К.В.",
+    "room": "302"
    },
    "added": {
     "sg": 0,
     "subject": "Химия",
     "teacher": "Распопова В.В.",
-    "room": "306"
+    "room": "308"
    }
   },
   {
-   "group": "262",
-   "n": 2,
-   "removed": {
-    "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Шустик С.Ф.",
-    "room": "203"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Обществоведение",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
-   }
-  },
-  {
-   "group": "262",
-   "n": 3,
-   "removed": {
-    "sg": 0,
-    "subject": "История Беларуси",
-    "teacher": "Колесникович Е.С.",
-    "room": "208"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Вахильчук А.В.",
-    "room": "115"
-   }
-  },
-  {
-   "group": "262",
+   "group": "261",
    "n": 6,
    "removed": {
     "sg": 0,
@@ -1685,9 +1631,41 @@
    },
    "added": {
     "sg": 0,
-    "subject": "Биология",
-    "teacher": "Попок А.С.",
-    "room": "308"
+    "subject": "Физика",
+    "teacher": "Карвацкая Ю.Л.",
+    "room": "206"
+   }
+  },
+  {
+   "group": "261",
+   "n": 7,
+   "removed": {
+    "sg": 0,
+    "subject": "Математика",
+    "teacher": "Селюжицкая М.А.",
+    "room": "314"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Физ. культ.",
+    "teacher": "Медведь В.А.",
+    "room": "Сз4"
+   }
+  },
+  {
+   "group": "262",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Допризывная подготовка",
+    "teacher": "Солоневич К.В.",
+    "room": "302"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Физ. культ.",
+    "teacher": "Невар Ю.Ф.",
+    "room": "Сз1"
    }
   },
   {
@@ -1695,68 +1673,157 @@
    "n": 7,
    "removed": {
     "sg": 0,
-    "subject": "Спецтехнология-электромехан.",
-    "teacher": "Козак В.М.",
-    "room": "205"
+    "subject": "Физ. культ.",
+    "teacher": "Невар Ю.Ф.",
+    "room": "Сз1"
    },
    "added": {
     "sg": 1,
-    "subject": "Пр. информ.",
-    "teacher": "Гришко С.А.",
+    "subject": "Ин. язык",
+    "teacher": "Панасюк Д.Г.",
+    "room": "310"
+   }
+  },
+  {
+   "group": "262",
+   "n": 7,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Ин. язык",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   }
+  },
+  {
+   "group": "262",
+   "n": 8,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "Математика",
+    "teacher": "Лукашевич Т.Н.",
     "room": "315"
    }
   },
   {
    "group": "262",
-   "n": 7,
-   "removed": null,
-   "added": {
-    "sg": 2,
-    "subject": "Пр. информ.",
-    "teacher": "Кирикович О.В.",
-    "room": "307"
-   }
-  },
-  {
-   "group": "331",
    "n": 8,
    "removed": {
-    "sg": 0,
-    "subject": "Спецтехнология-электромехан.",
-    "teacher": "Козак В.М.",
-    "room": "206"
+    "sg": 1,
+    "subject": "Ин. язык",
+    "teacher": "Панасюк Д.Г.",
+    "room": "310"
    },
-   "added": {
-    "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Мендель А.А.",
-    "room": "204"
-   }
+   "added": null
   },
   {
-   "group": "331",
+   "group": "262",
+   "n": 8,
+   "removed": {
+    "sg": 2,
+    "subject": "Ин. язык",
+    "teacher": "Яроцкая И.Н.",
+    "room": "311"
+   },
+   "added": null
+  },
+  {
+   "group": "321",
    "n": 9,
    "removed": {
     "sg": 0,
-    "subject": "Спецтехнология-электромехан.",
-    "teacher": "Козак В.М.",
-    "room": "206"
+    "subject": "Основы управ. ТС и БД",
+    "teacher": "Германович С.А.",
+    "room": "201"
    },
-   "added": {
-    "sg": 0,
-    "subject": "Устр-во и эксплуат.автом.«С»",
-    "teacher": "Мендель А.А.",
-    "room": "204"
-   }
+   "added": null
   },
   {
    "group": "41С",
-   "n": 3,
-   "removed": {
+   "n": 1,
+   "removed": null,
+   "added": {
     "sg": 0,
     "subject": "Методика ПО",
     "teacher": "Семенюк Л. А.",
     "room": "114"
+   }
+  },
+  {
+   "group": "41С",
+   "n": 2,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "Методика ПО",
+    "teacher": "Семенюк Л. А.",
+    "room": "114"
+   }
+  },
+  {
+   "group": "41С",
+   "n": 6,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "Осн. экономики",
+    "teacher": "Дыдышко Е.В.",
+    "room": "304"
+   }
+  },
+  {
+   "group": "41С",
+   "n": 6,
+   "removed": {
+    "sg": 1,
+    "subject": "Физ. культ.",
+    "teacher": "Медведь В.А.",
+    "room": "Сз4"
+   },
+   "added": null
+  },
+  {
+   "group": "41С",
+   "n": 6,
+   "removed": {
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Бонцевич А. М.",
+    "room": "Сз2"
+   },
+   "added": null
+  },
+  {
+   "group": "41С",
+   "n": 8,
+   "removed": {
+    "sg": 0,
+    "subject": "Механизац. и автом. СП",
+    "teacher": "Занько Н.И.",
+    "room": "306"
+   },
+   "added": null
+  },
+  {
+   "group": "41С",
+   "n": 9,
+   "removed": {
+    "sg": 0,
+    "subject": "Механизац. и автом. СП",
+    "teacher": "Занько Н.И.",
+    "room": "306"
+   },
+   "added": null
+  },
+  {
+   "group": "42С",
+   "n": 1,
+   "removed": {
+    "sg": 0,
+    "subject": "Произв. сварн. конструкций",
+    "teacher": "Рыжкова Л. А.",
+    "room": "105"
    },
    "added": {
     "sg": 0,
@@ -1766,7 +1833,23 @@
    }
   },
   {
-   "group": "41С",
+   "group": "42С",
+   "n": 2,
+   "removed": {
+    "sg": 0,
+    "subject": "Произв. сварн. конструкций",
+    "teacher": "Рыжкова Л. А.",
+    "room": "105"
+   },
+   "added": {
+    "sg": 0,
+    "subject": "Проектир. сварн. конструкций",
+    "teacher": "Гладких Ю.Л.",
+    "room": "103"
+   }
+  },
+  {
+   "group": "42С",
    "n": 4,
    "removed": {
     "sg": 0,
@@ -1775,36 +1858,31 @@
     "room": "114"
    },
    "added": {
-    "sg": 0,
-    "subject": "Проектир. сварн. конструкций",
-    "teacher": "Гладких Ю.Л.",
-    "room": "103"
+    "sg": 1,
+    "subject": "Физ. культ.",
+    "teacher": "Медведь В.А.",
+    "room": "Сз4"
    }
   },
   {
-   "group": "41С",
+   "group": "42С",
+   "n": 4,
+   "removed": null,
+   "added": {
+    "sg": 2,
+    "subject": "Физ. культ.",
+    "teacher": "Бонцевич А. М.",
+    "room": "Сз2"
+   }
+  },
+  {
+   "group": "42С",
    "n": 5,
    "removed": {
     "sg": 0,
-    "subject": "Проектир. сварн. конструкций",
-    "teacher": "Гладких Ю.Л.",
-    "room": "103"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Произв. сварн. конструкций",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
-   }
-  },
-  {
-   "group": "41С",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "Проектир. сварн. конструкций",
-    "teacher": "Гладких Ю.Л.",
-    "room": "103"
+    "subject": "Механизац. и автом. СП",
+    "teacher": "Занько Н.И.",
+    "room": "306"
    },
    "added": {
     "sg": 1,
@@ -1814,8 +1892,8 @@
    }
   },
   {
-   "group": "41С",
-   "n": 6,
+   "group": "42С",
+   "n": 5,
    "removed": null,
    "added": {
     "sg": 2,
@@ -1825,133 +1903,68 @@
    }
   },
   {
-   "group": "41С",
-   "n": 7,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Произв. сварн. конструкций",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
-   }
-  },
-  {
-   "group": "41С",
-   "n": 8,
-   "removed": {
-    "sg": 0,
-    "subject": "Произв. сварн. конструкций",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
-   },
-   "added": null
-  },
-  {
-   "group": "41С",
-   "n": 9,
-   "removed": {
-    "sg": 0,
-    "subject": "Произв. сварн. конструкций",
-    "teacher": "Рыжкова Л. А.",
-    "room": "105"
-   },
-   "added": null
-  },
-  {
    "group": "42С",
-   "n": 4,
+   "n": 8,
    "removed": null,
    "added": {
     "sg": 0,
     "subject": "Механизац. и автом. СП",
     "teacher": "Занько Н.И.",
     "room": "306"
-   }
-  },
-  {
-   "group": "42С",
-   "n": 4,
-   "removed": {
-    "sg": 1,
-    "subject": "Физ. культ.",
-    "teacher": "Медведь В.А.",
-    "room": "Сз4"
-   },
-   "added": null
-  },
-  {
-   "group": "42С",
-   "n": 4,
-   "removed": {
-    "sg": 2,
-    "subject": "Физ. культ.",
-    "teacher": "Бонцевич А. М.",
-    "room": "Сз2"
-   },
-   "added": null
-  },
-  {
-   "group": "42С",
-   "n": 6,
-   "removed": {
-    "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Дыдышко Е.В.",
-    "room": "304"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Механизац. и автом. СП",
-    "teacher": "Занько Н.И.",
-    "room": "306"
-   }
-  },
-  {
-   "group": "42С",
-   "n": 8,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Дыдышко Е.В.",
-    "room": "304"
-   }
-  },
-  {
-   "group": "221",
-   "n": 1,
-   "removed": {
-    "sg": 2,
-    "subject": "Пр. черчен.",
-    "teacher": "Картелев Ю.В.",
-    "room": "204"
-   },
-   "added": {
-    "sg": 2,
-    "subject": "Пр. черчен.",
-    "teacher": "Картелев Ю.В.",
-    "room": "206"
    }
   },
   {
    "group": "221",
    "n": 2,
    "removed": {
-    "sg": 2,
-    "subject": "Пр. черчен.",
-    "teacher": "Картелев Ю.В.",
-    "room": "204"
+    "sg": 0,
+    "subject": "Физика",
+    "teacher": "Карвацкая Ю.Л.",
+    "room": "206"
    },
    "added": {
-    "sg": 2,
-    "subject": "Пр. черчен.",
-    "teacher": "Картелев Ю.В.",
-    "room": "305"
+    "sg": 0,
+    "subject": "Обществоведение",
+    "teacher": "Пешко Н.Н.",
+    "room": "313"
    }
   },
   {
    "group": "221",
    "n": 3,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "Математика",
+    "teacher": "Лукашевич Т.Н.",
+    "room": "315"
+   }
+  },
+  {
+   "group": "221",
+   "n": 3,
+   "removed": {
+    "sg": 1,
+    "subject": "Пр. информ.",
+    "teacher": "Козак В.М.",
+    "room": "205"
+   },
+   "added": null
+  },
+  {
+   "group": "221",
+   "n": 3,
+   "removed": {
+    "sg": 2,
+    "subject": "Пр. информ.",
+    "teacher": "Кирикович О.В.",
+    "room": "307"
+   },
+   "added": null
+  },
+  {
+   "group": "221",
+   "n": 4,
    "removed": null,
    "added": {
     "sg": 0,
@@ -1962,39 +1975,6 @@
   },
   {
    "group": "221",
-   "n": 3,
-   "removed": {
-    "sg": 1,
-    "subject": "Пр. информ.",
-    "teacher": "Козак В.М.",
-    "room": "205"
-   },
-   "added": null
-  },
-  {
-   "group": "221",
-   "n": 3,
-   "removed": {
-    "sg": 2,
-    "subject": "Пр. информ.",
-    "teacher": "Кирикович О.В.",
-    "room": "307"
-   },
-   "added": null
-  },
-  {
-   "group": "221",
-   "n": 4,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Русский язык",
-    "teacher": "Володкевич В.Н.",
-    "room": "312"
-   }
-  },
-  {
-   "group": "221",
    "n": 4,
    "removed": {
     "sg": 1,
@@ -2018,55 +1998,49 @@
   {
    "group": "221",
    "n": 5,
-   "removed": null,
+   "removed": {
+    "sg": 0,
+    "subject": "Белорусский язык",
+    "teacher": "Батюшко О.В.",
+    "room": "309"
+   },
    "added": {
     "sg": 0,
-    "subject": "Математика",
-    "teacher": "Лукашевич Т.Н.",
-    "room": "315"
+    "subject": "Химия",
+    "teacher": "Распопова В.В.",
+    "room": "308"
    }
   },
   {
    "group": "221",
    "n": 6,
    "removed": {
-    "sg": 1,
-    "subject": "Ин. язык",
-    "teacher": "Панасюк Д.Г.",
-    "room": "310"
+    "sg": 0,
+    "subject": "Физ. культ.",
+    "teacher": "Мельникович В.В.",
+    "room": "Сз3"
    },
    "added": null
   },
   {
    "group": "221",
-   "n": 6,
+   "n": 8,
    "removed": {
-    "sg": 2,
-    "subject": "Ин. язык",
-    "teacher": "Яроцкая И.Н.",
-    "room": "311"
+    "sg": 0,
+    "subject": "Обществоведение",
+    "teacher": "Пешко Н.Н.",
+    "room": "313"
    },
    "added": null
   },
   {
    "group": "222",
    "n": 1,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Математика",
-    "teacher": "Лукашевич Т.Н.",
-    "room": "315"
-   }
-  },
-  {
-   "group": "222",
-   "n": 1,
    "removed": {
     "sg": 1,
-    "subject": "Пр. информ.",
-    "teacher": "Козак В.М.",
-    "room": "205"
+    "subject": "Пр. черчен.",
+    "teacher": "Стрельчук Н.Р.",
+    "room": "210"
    },
    "added": null
   },
@@ -2075,26 +2049,48 @@
    "n": 1,
    "removed": {
     "sg": 2,
-    "subject": "Пр. информ.",
-    "teacher": "Кирикович О.В.",
-    "room": "307"
+    "subject": "Пр. черчен.",
+    "teacher": "Картелев Ю.В.",
+    "room": "115"
    },
    "added": null
   },
   {
    "group": "222",
    "n": 2,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Русская литература",
-    "teacher": "Володкевич В.Н.",
-    "room": "312"
-   }
+   "removed": {
+    "sg": 1,
+    "subject": "Пр. черчен.",
+    "teacher": "Стрельчук Н.Р.",
+    "room": "210"
+   },
+   "added": null
   },
   {
    "group": "222",
    "n": 2,
+   "removed": {
+    "sg": 2,
+    "subject": "Пр. черчен.",
+    "teacher": "Картелев Ю.В.",
+    "room": "115"
+   },
+   "added": null
+  },
+  {
+   "group": "222",
+   "n": 3,
+   "removed": null,
+   "added": {
+    "sg": 0,
+    "subject": "Физика",
+    "teacher": "Карвацкая Ю.Л.",
+    "room": "206"
+   }
+  },
+  {
+   "group": "222",
+   "n": 3,
    "removed": {
     "sg": 1,
     "subject": "Ин. язык",
@@ -2105,7 +2101,7 @@
   },
   {
    "group": "222",
-   "n": 2,
+   "n": 3,
    "removed": {
     "sg": 2,
     "subject": "Ин. язык",
@@ -2116,55 +2112,7 @@
   },
   {
    "group": "222",
-   "n": 3,
-   "removed": {
-    "sg": 0,
-    "subject": "Спецтехнология-электромонт.",
-    "teacher": "Костюков Р.Н.",
-    "room": "303"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "История Беларуси",
-    "teacher": "Колесникович Е.С.",
-    "room": "208"
-   }
-  },
-  {
-   "group": "222",
-   "n": 4,
-   "removed": {
-    "sg": 0,
-    "subject": "Спецтехнология-электромонт.",
-    "teacher": "Костюков Р.Н.",
-    "room": "303"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Вахильчук А.В.",
-    "room": "115"
-   }
-  },
-  {
-   "group": "222",
    "n": 5,
-   "removed": {
-    "sg": 0,
-    "subject": "Физ. культ.",
-    "teacher": "Мельникович В.В.",
-    "room": "Сз3"
-   },
-   "added": {
-    "sg": 0,
-    "subject": "Химия",
-    "teacher": "Распопова В.В.",
-    "room": "308"
-   }
-  },
-  {
-   "group": "241",
-   "n": 1,
    "removed": {
     "sg": 0,
     "subject": "Астрономия",
@@ -2173,20 +2121,9 @@
    },
    "added": {
     "sg": 0,
-    "subject": "Основы права",
-    "teacher": "Пешко Н.Н.",
-    "room": "313"
-   }
-  },
-  {
-   "group": "241",
-   "n": 9,
-   "removed": null,
-   "added": {
-    "sg": 0,
-    "subject": "Химия",
-    "teacher": "Распопова В.В.",
-    "room": "308"
+    "subject": "Белорусский язык",
+    "teacher": "Батюшко О.В.",
+    "room": "309"
    }
   },
   {
@@ -2194,15 +2131,15 @@
    "n": 1,
    "removed": {
     "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Вахильчук А.В.",
-    "room": "115"
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
    },
    "added": {
     "sg": 0,
-    "subject": "История Беларуси",
-    "teacher": "Колесникович Е.С.",
-    "room": "309"
+    "subject": "ПО слесарь",
+    "teacher": "Бурда М.А.",
+    "room": "108"
    }
   },
   {
@@ -2210,15 +2147,15 @@
    "n": 2,
    "removed": {
     "sg": 0,
-    "subject": "Осн. экономики",
-    "teacher": "Вахильчук А.В.",
-    "room": "115"
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
    },
    "added": {
     "sg": 0,
-    "subject": "Биология",
-    "teacher": "Попок А.С.",
-    "room": "308"
+    "subject": "ПО слесарь",
+    "teacher": "Бурда М.А.",
+    "room": "108"
    }
   },
   {
@@ -2226,49 +2163,64 @@
    "n": 3,
    "removed": {
     "sg": 0,
-    "subject": "Охрана труда",
-    "teacher": "Шустик С.Ф.",
-    "room": "203"
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
    },
    "added": {
     "sg": 0,
-    "subject": "Химия",
-    "teacher": "Распопова В.В.",
-    "room": "207"
+    "subject": "ПО слесарь",
+    "teacher": "Бурда М.А.",
+    "room": "108"
    }
   },
   {
    "group": "251",
-   "n": 8,
-   "removed": null,
+   "n": 4,
+   "removed": {
+    "sg": 0,
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
+   },
    "added": {
     "sg": 0,
-    "subject": "Химия",
-    "teacher": "Распопова В.В.",
-    "room": "314"
+    "subject": "ПО слесарь",
+    "teacher": "Бурда М.А.",
+    "room": "108"
    }
   },
   {
    "group": "251",
-   "n": 8,
+   "n": 5,
    "removed": {
-    "sg": 1,
-    "subject": "Ин. язык",
-    "teacher": "Панасюк Д.Г.",
-    "room": "310"
+    "sg": 0,
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
    },
-   "added": null
+   "added": {
+    "sg": 0,
+    "subject": "ПО слесарь",
+    "teacher": "Бурда М.А.",
+    "room": "108"
+   }
   },
   {
    "group": "251",
-   "n": 8,
+   "n": 6,
    "removed": {
-    "sg": 2,
-    "subject": "Ин. язык",
-    "teacher": "Яроцкая И.Н.",
-    "room": "311"
+    "sg": 0,
+    "subject": "ПО фрезеровщик",
+    "teacher": "Скалпешкин А.В.",
+    "room": "23"
    },
-   "added": null
+   "added": {
+    "sg": 0,
+    "subject": "ПО слесарь",
+    "teacher": "Бурда М.А.",
+    "room": "108"
+   }
   }
  ]
 }
